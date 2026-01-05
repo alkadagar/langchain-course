@@ -18,7 +18,6 @@ agent = create_agent(model=llm, tools=tools)
 
 
 def main():
-    TAVILY_API_KEY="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"
 
     print("Hello from langchain-course!")
     result = agent.invoke({"messages": HumanMessage(content="Search job openings in Google on linkedin where the location is Gurgaon, India")})
